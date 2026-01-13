@@ -1,5 +1,13 @@
 # VieLink - Link-in-Bio Platform
 
+This project was developed as a team effort for the Introduction to Software Engineer course at HCMUS.
+
+Team Members: 
+- Nguyen Thanh Nhan
+- Phan Trong Dai
+- Nguyen Thanh Khoi
+- Dang Minh Anh
+  
 A modern, microservice-ready link-in-bio platform built with React, TypeScript, and Firebase. This project follows clean architecture principles with feature-based code organization.
 
 ## 🚀 Features
@@ -12,6 +20,7 @@ A modern, microservice-ready link-in-bio platform built with React, TypeScript, 
 - **AI Bio Writer**: AI-powered bio generation and improvement using Google Gemini
 - **Theme System**: Comprehensive theme presets with customizable backgrounds, buttons, fonts, and colors
 - **Local Image Storage**: Images stored locally using IndexedDB for MVP
+- **Apps Script (Optional)**: Simple webhook logging to Google Sheets via `VITE_GOOGLE_SCRIPT_URL`
 
 ## 📁 Project Structure
 
@@ -96,6 +105,10 @@ VITE_FIREBASE_STORAGE_BUCKET=your_project_id.appspot.com
 VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
 VITE_FIREBASE_APP_ID=your_app_id
 VITE_FIREBASE_MEASUREMENT_ID=your_measurement_id
+
+# Optional integrations
+# Google Apps Script webhook URL (for logging to Google Sheets)
+VITE_GOOGLE_SCRIPT_URL=https://script.google.com/macros/s/your_script_id/exec
 ```
 
 ### 5. Configure Firestore Security Rules
@@ -129,6 +142,7 @@ npm run dev
 ```
 
 The app will open at [http://localhost:3000](http://localhost:3000)
+> Note: Vite default dev server runs at http://localhost:5173
 
 ## 📝 Available Scripts
 
